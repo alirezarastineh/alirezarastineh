@@ -17,8 +17,8 @@ I build web products with AI features, from the interface to the server they run
 ## Stack
 
 <table>
-  <tr><td><b>Interface</b></td><td><code>TypeScript</code> <code>Angular</code> <code>AnalogJS</code> <code>React</code> <code>Next.js</code> <code>Vue 3</code> <code>Tailwind CSS</code></td></tr>
-  <tr><td><b>Server and data</b></td><td><code>Node.js</code> <code>Hono</code> <code>FastAPI</code> <code>Django</code> <code>PostgreSQL</code> <code>Drizzle</code></td></tr>
+  <tr><td><b>Interface</b></td><td><code>TypeScript</code> <code>React</code> <code>Next.js</code> <code>Vue 3</code> <code>Angular</code> <code>AnalogJS</code> <code>Tailwind CSS</code></td></tr>
+  <tr><td><b>Server and data</b></td><td><code>Node.js</code> <code>NestJS</code> <code>Hono</code> <code>FastAPI</code> <code>Django</code> <code>PostgreSQL</code> <code>MongoDB</code> <code>Drizzle</code></td></tr>
   <tr><td><b>AI</b></td><td><code>AI SDK</code> <code>LangGraph</code> <code>RAG</code> <code>Tool calling</code> <code>Evals</code> <code>Guardrails</code> <code>MCP</code></td></tr>
   <tr><td><b>Delivery</b></td><td><code>Docker</code> <code>Caddy</code> <code>GitHub Actions</code> <code>Hetzner</code> <code>Sentry</code></td></tr>
   <tr><td><b>Quality</b></td><td><code>Vitest</code> <code>Playwright</code> <code>axe-core</code> <code>Lighthouse CI</code></td></tr>
