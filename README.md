@@ -1,88 +1,60 @@
-<div align="center">
-  <img height="220" src="https://i.imgur.com/uQxrzAm.png"/>
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
+  <img src="./assets/banner-dark.svg" alt="Alireza Rastineh. I turn language models into products that keep working after the demo. Full-Stack AI Engineer in Berlin." width="100%">
+</picture>
 
-###
+<p align="center">
+  <a href="https://alirezarastineh.me"><b>alirezarastineh.me</b></a>
+  &nbsp;&nbsp;|&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/alirezarastineh">LinkedIn</a>
+  &nbsp;&nbsp;|&nbsp;&nbsp;
+  <a href="mailto:contact@alirezarastineh.me">contact@alirezarastineh.me</a>
+</p>
 
-<div align="center">
-  <a href="https://www.linkedin.com/in/alirezarastineh/" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="90" height="40" alt="linkedin logo"  />
-  </a>
-  <a href="mailto:alirezarastineh95@gmail.com" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="90" height="40" alt="gmail logo"  />
-  </a>
-</div>
+I build web products with AI features, from the interface to the server they run on. The AI parts cite their sources, tests and guardrails catch regressions, and CI, containers and monitoring keep it all running.
 
-###
+## Stack
 
-<p align="left">
+| | |
+|---|---|
+| **Interface** | `TypeScript` `Angular` `AnalogJS` `React` `Next.js` `Vue 3` `Tailwind CSS` |
+| **Server and data** | `Node.js` `Hono` `FastAPI` `Django` `PostgreSQL` `Drizzle` |
+| **AI** | `AI SDK` `LangGraph` `RAG` `Tool calling` `Evals` `Guardrails` `MCP` |
+| **Delivery** | `Docker` `Caddy` `GitHub Actions` `Hetzner` `Sentry` |
+| **Quality** | `Vitest` `Playwright` `axe-core` `Lighthouse CI` |
 
-Full-Stack-Softwareentwickler | M. Sc. Software Engineering<br><br>
+## Selected work
 
-Ich baue digitale Produkte, die Menschen wirklich gern benutzen.<br>
-Aus groben Ideen forme ich klare, stabile Anwendungen mit ruhiger Oberfläche und sinnvoller Struktur.<br>
-Mir ist wichtig, dass Dinge schnell starten, leicht zu verstehen sind und auch nach Monaten noch gut wartbar bleiben.<br><br>
+Each one has a case study on [alirezarastineh.me](https://alirezarastineh.me/en#projects).
 
-Von der ersten Skizze bis zum laufenden Betrieb begleite ich den ganzen Weg:<br>
-Anforderungen sortieren, Lösungen entwerfen, Schritt für Schritt umsetzen, testen, ausrollen, verbessern.<br>
-Ich mag Produkte, die den Alltag erleichtern – interne Tools, übersichtliche Dashboards, kleine Automatismen, die Zeit sparen.<br><br>
+- **[Portfolio](https://github.com/alirezarastineh/Portfolio-2026)**: this profile's website, built end to end. Angular and AnalogJS, a Hono API with its own CMS, PostgreSQL, and an assistant that answers from the site's content with citations. [Case study](https://alirezarastineh.me/en/work/portfolio)
+- **PERSiBER**: an event app with signed tickets. Next.js, React, Capacitor, WebAuthn. [Case study](https://alirezarastineh.me/en/work/persiber)
+- **KPI Dashboard**: a configurable dashboard for green-space data. Vue 3 and TypeScript. [Case study](https://alirezarastineh.me/en/work/dashboard)
+- **Customer Portal**: a portal for customers and staff. Next.js, Redux Toolkit, TanStack Table. [Case study](https://alirezarastineh.me/en/work/customer-portal)
+- **Operations Analytics**: work and cost analysis for works depots. Vue 3, Pinia, TanStack Table. [Case study](https://alirezarastineh.me/en/work/bda-web)
 
-Auch außerhalb der Arbeit entwickle ich gern nützliche Helfer,<br>
-z. B. für Organisation, Einlass und Gästemanagement bei Events.<br>
-So halte ich meinen Blick für echte Probleme und praktische Details scharf.<br><br>
+## Outside software
 
-In der Zusammenarbeit setze ich auf klare Worte, verlässliche Absprachen und sauberes Handwerk.<br>
-Ich erkläre komplexe Themen verständlich, dokumentiere sorgfältig und gebe Feedback, das weiterbringt.<br>
-Multilingual aufzuwachsen hilft mir, verschiedene Perspektiven zusammenzubringen und Missverständnisse früh zu vermeiden.<br><br>
+Sprinter: German national relay team and SCC Berlin, Berlin and Brandenburg champion 2018. [World Athletics](https://worldathletics.org/athletes/germany/alireza-rastineh-14705514)
 
-Mein nächster Schritt ist der Ausbau Richtung Senior:<br>
-mehr Verantwortung für Struktur und Qualität,<br>
-Mentoring im Team und ein stärkerer Beitrag zu Produkt- und Technikentscheidungen.<br><br>
+<details>
+<summary><b>Auf Deutsch</b></summary>
 
-Am Ende zählt für mich, dass wir gemeinsam Dinge bauen,<br>
-die Bestand haben und sich richtig anfühlen.<br>
+<br>
 
+**Full-Stack AI Engineer in Berlin.** Ich mache aus Sprachmodellen Produkte, die auch nach der Demo funktionieren.
 
-###
+Ich baue Webprodukte mit KI-Funktionen, von der Oberfläche bis zum Server. Die KI-Teile nennen ihre Quellen. Tests und Schutzregeln fangen Fehler früh ab. CI, Container und Monitoring halten alles am Laufen.
 
-<div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" height="40" alt="bootstrap logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/tailwindcss/06B6D4" height="40" alt="tailwindcss logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/vite/646CFF" height="40" alt="vite logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="40" alt="nextjs logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="40" alt="mongodb logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" height="40" alt="express logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" height="40" alt="firebase logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="40" alt="github logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/canva/canva-original.svg" height="40" alt="canva logo"  />
-</div>
+**Ausgewählte Arbeiten**, jeweils mit einer Fallstudie auf [alirezarastineh.me](https://alirezarastineh.me/de#projects):
 
-###
+- **[Portfolio](https://github.com/alirezarastineh/Portfolio-2026)**: diese Website, komplett selbst gebaut. [Fallstudie](https://alirezarastineh.me/de/work/portfolio)
+- **PERSiBER**: Event-App mit signierten Tickets. [Fallstudie](https://alirezarastineh.me/de/work/persiber)
+- **KPI Dashboard**: konfigurierbares Dashboard für Grünflächendaten. [Fallstudie](https://alirezarastineh.me/de/work/dashboard)
+- **Customer Portal**: Portal für Kunden und Mitarbeitende. [Fallstudie](https://alirezarastineh.me/de/work/customer-portal)
+- **Operations Analytics**: Betriebsdatenauswertung für Baubetriebshöfe. [Fallstudie](https://alirezarastineh.me/de/work/bda-web)
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=alirezarastineh&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false&order=2" height="150" alt="languages graph"  />
-</div>
+**Außerhalb der Software:** Leistungssport im Sprint. Staffel der deutschen Nationalmannschaft und SCC Berlin, Berliner und Brandenburger Meister 2018.
 
-###
+</details>
