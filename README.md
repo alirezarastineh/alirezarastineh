@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
-  <img src="./assets/banner-dark.svg" alt="Alireza Rastineh. I turn language models into products that keep working after the demo. Full-Stack AI Engineer in Berlin." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/alirezarastineh/alirezarastineh/main/assets/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/alirezarastineh/alirezarastineh/main/assets/banner-light.svg">
+  <img src="https://raw.githubusercontent.com/alirezarastineh/alirezarastineh/main/assets/banner-dark.svg" alt="Alireza Rastineh. I turn language models into products that keep working after the demo. Full-Stack AI Engineer in Berlin." width="100%">
 </picture>
 
 <p align="center">
@@ -16,13 +16,13 @@ I build web products with AI features, from the interface to the server they run
 
 ## Stack
 
-| | |
-|---|---|
-| **Interface** | `TypeScript` `Angular` `AnalogJS` `React` `Next.js` `Vue 3` `Tailwind CSS` |
-| **Server and data** | `Node.js` `Hono` `FastAPI` `Django` `PostgreSQL` `Drizzle` |
-| **AI** | `AI SDK` `LangGraph` `RAG` `Tool calling` `Evals` `Guardrails` `MCP` |
-| **Delivery** | `Docker` `Caddy` `GitHub Actions` `Hetzner` `Sentry` |
-| **Quality** | `Vitest` `Playwright` `axe-core` `Lighthouse CI` |
+<table>
+  <tr><td><b>Interface</b></td><td><code>TypeScript</code> <code>Angular</code> <code>AnalogJS</code> <code>React</code> <code>Next.js</code> <code>Vue 3</code> <code>Tailwind CSS</code></td></tr>
+  <tr><td><b>Server and data</b></td><td><code>Node.js</code> <code>Hono</code> <code>FastAPI</code> <code>Django</code> <code>PostgreSQL</code> <code>Drizzle</code></td></tr>
+  <tr><td><b>AI</b></td><td><code>AI SDK</code> <code>LangGraph</code> <code>RAG</code> <code>Tool calling</code> <code>Evals</code> <code>Guardrails</code> <code>MCP</code></td></tr>
+  <tr><td><b>Delivery</b></td><td><code>Docker</code> <code>Caddy</code> <code>GitHub Actions</code> <code>Hetzner</code> <code>Sentry</code></td></tr>
+  <tr><td><b>Quality</b></td><td><code>Vitest</code> <code>Playwright</code> <code>axe-core</code> <code>Lighthouse CI</code></td></tr>
+</table>
 
 ## Selected work
 
